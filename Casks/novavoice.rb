@@ -1,6 +1,6 @@
 cask "novavoice" do
   version "0.8.8"
-  sha256 "614937f2cccd9673692c2d1daba178f7f6995166a9af8a05de26d15d2739bde1"
+  sha256 "2a237195b0f7129e9b6bfe6f01e28361888279cc8413b95afea94bf8d47a7420"
 
   url "https://novavoice.org/updates/macos/NovaVoice_#{version}_universal.dmg"
   name "NovaVoice"
